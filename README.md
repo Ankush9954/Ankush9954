@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi there 👋, I'm Ankush!
 
-<!--
-**Ankush9954/Ankush9954** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Full-Stack Developer** passionate about building scalable and efficient web applications using modern technologies.
 
-Here are some ideas to get you started:
+### 💻 Tech Stack & Tools
+- **Backend:** Node.js, Express, TypeScript  
+- **Database:** MongoDB, Mongoose  
+- **DevOps & Deployment:** Docker, Vercel  
+- **Other Tools:** Git, REST APIs, Authentication & Authorization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+- Advanced TypeScript patterns  
+- Microservices architecture  
+- Cloud-native application deployment
+
+### 📫 How to reach me
+- Email: ankush9954@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/ankush-kumar-thakur-698b2419a/  
+
+### ⚡ Fun Fact
+I enjoy optimizing backend performance and turning ideas into production-ready software.
+
+---
+
+*“Code is like humor. When you have to explain it, it’s bad.” – Cory House*
